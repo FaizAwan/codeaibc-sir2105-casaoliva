@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CasaOliva — Mediterranean Gourmet, Valencia</title>
+<meta name="description" content="Build a Mediterranean hamper from Valencia: olive oils, honey, cheese and saffron, packed by hand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800;900&family=Playfair+Display:ital,wght@1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="nav">
+  <a class="brand" href="#top">CASA<em>oliva</em></a>
+  <nav id="nav-links"><a href="#builder">Hamper Builder</a><a href="#rail">The Pantry</a><a href="#story">Our Market</a><a href="#book">Order</a></nav>
+  <div class="nav-actions">
+    <button id="cart-btn" aria-label="Open Crate">Crate <span id="cart-badge">0</span></button>
+    <button id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <section class="hero" id="hero">
+    <img class="hero-img" id="hero-img" src="assets/hero.jpg" alt="CasaOliva in Valencia" fetchpriority="high">
+    <div class="hero-shade" id="hero-shade"></div>
+    <div class="hero-text" id="hero-text">
+      <p class="eyebrow">Valencia · Ruzafa · Est. 2014</p>
+      <h1>THE MEDITERRANEAN,<br><em>boxed by hand.</em></h1>
+      <p class="hero-sub">Small-farm olive oil, orange-blossom honey and market cheese from Valencia. Build a hamper and watch the crate fill.</p>
+      <div class="hero-btns">
+        <a href="#builder" class="btn accent">Build a hamper</a>
+        <a href="#rail" class="btn ghost">Visit the pantry</a>
+      </div>
+    </div>
+    <div class="hero-meta" id="hero-meta"><span>Tue–Sat</span><span>09:30 – 20:00</span><span>Ships EU-wide</span></div>
+  </section>
+</div>
+
+<div class="marquee"><div class="marquee-track"><span>First cold press</span><i>◆</i><span>Small farms only</span><i>◆</i><span>Packed by hand</span><i>◆</i><span>Gift notes free</span><i>◆</i><span>Valencia market daily</span><i>◆</i><span>First cold press</span><i>◆</i><span>Small farms only</span><i>◆</i><span>Packed by hand</span><i>◆</i><span>Gift notes free</span><i>◆</i><span>Valencia market daily</span><i>◆</i></div></div>
+
+<section class="builder" id="builder">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Hamper Builder</p>
+    <h2>FILL <em>the crate.</em></h2>
+    <p>Eight spaces in every wooden crate. Add what you love, we pack it in straw with a handwritten note.</p>
+  </div>
+
+  <div class="builder-grid">
+    <div>
+      <div class="tabs" id="build-tabs"></div>
+      <div id="build-list"></div>
+    </div>
+    <aside class="panel">
+      <div class="panel-visual"><div class="crate" id="crate"></div></div>
+      <div class="panel-row"><span>In the box</span><strong id="box-count">0</strong></div>
+      <div class="panel-row"><span>Total (demo prices)</span><strong id="box-total">€0</strong></div>
+      <div class="progress"><div id="box-progress"></div></div>
+      <p class="hint" id="box-hint"></p>
+      <ul class="spec-list" id="box-list"></ul>
+      <label class="toggle-row"><span id="wrap-label">Linen gift wrap + note (+€6)</span><input type="checkbox" id="wrap-toggle"></label>
+      <button id="box-order" class="btn accent full" disabled>Review &amp; order</button>
+    </aside>
+  </div>
+</section>
+
+<section id="rail-sec">
+  <div class="sec-head row reveal">
+    <div><p class="eyebrow">The Pantry</p><h2>FROM <em>our shelves</em></h2></div>
+    <div class="rail-btns">
+      <button id="rail-prev" aria-label="Previous">←</button>
+      <button id="rail-next" aria-label="Next">→</button>
+    </div>
+  </div>
+  <div class="rail" id="rail"></div>
+  <p class="rail-hint">Drag or use the arrows · demo prices</p>
+</section>
+
+<section class="story" id="story">
+  <div class="story-img reveal"><img src="assets/market.jpg" alt="Valencia central market stalls" loading="lazy"></div>
+  <div class="story-text reveal">
+    <p class="eyebrow">Our Market</p>
+    <h2>BOUGHT AT DAWN.<br><em>Sold by name.</em></h2>
+    <p>Every morning starts at Valencia's central market, tasting before we buy. If we cannot name the farm, it does not reach the shelf.</p><p>The crate you build is packed the same afternoon, in straw, by the same hands that chose it.</p>
+    <div class="stats"><div><strong>34</strong><span>small farms</span></div><div><strong>11 yrs</strong><span>in Ruzafa</span></div><div><strong>8</strong><span>spaces per crate</span></div></div>
+  </div>
+</section>
+
+<section class="gallery"><figure class="reveal"><img src="assets/hero.jpg" alt="The tasting table" loading="lazy"><figcaption>The tasting table</figcaption></figure><figure class="reveal"><img src="assets/cheese.jpg" alt="Market cheese" loading="lazy"><figcaption>Market cheese</figcaption></figure><figure class="reveal"><img src="assets/honey.jpg" alt="Orange-blossom honey" loading="lazy"><figcaption>Orange-blossom honey</figcaption></figure></section>
+
+<section class="book" id="book">
+  <img class="book-bg" src="assets/market.jpg" alt="" loading="lazy">
+  <div class="book-shade"></div>
+  <div class="book-card reveal">
+    <p class="eyebrow">Hamper order</p>
+    <h2>SEND IT <em>somewhere loved</em></h2>
+    <p class="book-summary" id="book-summary">Tell us where the crate is going. We confirm stock and delivery before anything is charged.</p>
+    <form id="book-form">
+      <label>Name<input required id="f-name" type="text" placeholder="Your name"></label>
+      <div class="form-row">
+        <label>Date<input required type="date" id="f-date"></label>
+        <label>Delivery<select id="f-select"><option>Collect in Ruzafa</option><option>Valencia city</option><option>Spain</option><option>EU-wide</option></select></label>
+      </div>
+      <button class="btn accent full" type="submit">Send on WhatsApp</button>
+      <p class="demo-note">This opens WhatsApp with your details filled in — nothing is booked or charged until CasaOliva confirms.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="brand">CASA<em>oliva</em></div>
+  <p>Ruzafa, Valencia · Tue–Sat 09:30–20:00</p>
+  <p><a href="https://wa.me/923012481127">WhatsApp 0301-2481127</a> · <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></p>
+  <p>Demo website — prices are illustrative.</p>
+</footer>
+
+<div id="drawer-shade"></div>
+<aside id="drawer" aria-label="Crate">
+  <div class="drawer-head"><h3>Your <em>crate</em></h3><button id="drawer-close" aria-label="Close">✕</button></div>
+  <ul id="drawer-list"></ul>
+  <p id="drawer-empty">Nothing here yet. Add something you like.</p>
+  <div class="drawer-foot">
+    <div class="panel-row"><span>Total (demo prices)</span><strong id="drawer-total">€0</strong></div>
+    <button id="drawer-order" class="btn accent full" disabled>Order on WhatsApp</button>
+    <p class="demo-note">Opens WhatsApp with your order — payment is arranged with CasaOliva directly.</p>
+  </div>
+</aside>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
